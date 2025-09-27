@@ -1,0 +1,7 @@
+product_id,product_name,product_type,weight_tons,stock_qty,last_updated
+1,Fabricated Counterweight A,Fabricated,5,12,27-09-2025
+2,Fabricated Counterweight B,Fabricated,8,3,27-09-2025
+3,Cast Iron Counterweight X,Cast Iron,10,20,27-09-2025
+4,Cast Iron Counterweight Y,Cast Iron,15,2,27-09-2025
+5,Fabricated Counterweight C,Fabricated,2,8,26-09-2025
+6,Counterweight Spare Z,Fabricated,1,0,20-09-2025
